@@ -36,4 +36,4 @@ Template variable output is escaped by default, to unescape (for example, if you
 
 ## Route Model Binding
 
-Bang this into routes.php - `Route::resource('<modelname>', 'xxxController');` and you then automagically get a bunch of routes.
+Bang this into routes.php - `Route::resource('<modelname>', 'xxxController');` and you then automagically get a bunch of routes for <modelname>/create <modelname>/edit etc
